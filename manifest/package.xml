@@ -1,23 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Package xmlns="http://soap.sforce.com/2006/04/metadata">
     <types>
-        <members>*</members>
+        <members>Member__c</members>
+        <members>Membership_Plan__c</members>
+        <members>Trainer__c</members>
+        <members>Class__c</members>
+        <members>Enrollment__c</members>
         <name>CustomObject</name>
     </types>
     <types>
-        <members>*</members>
+        <members>Member__c</members>
+        <members>Membership_Plan__c</members>
+        <members>Trainer__c</members>
+        <members>Class__c</members>
+        <members>Enrollment__c</members>
         <name>CustomTab</name>
     </types>
     <types>
-        <members>*</members>
+        <members>Class_Sync_Owner_to_Trainer_User</members>
         <name>Flow</name>
     </types>
     <types>
-        <members>*</members>
+        <members>Trainer</members>
         <name>PermissionSet</name>
     </types>
     <types>
-        <members>*</members>
+        <members>Front Desk Staff</members>
+        <members>Studio Manager</members>
         <name>Profile</name>
     </types>
     <version>67.0</version>
